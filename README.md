@@ -1,18 +1,28 @@
-# React + Vite
+# Tic-Tac-Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A tic-tac-toe game in React, played against a bot.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- The bot uses the **minimax algorithm**: it looks at every possible game and picks the best move
+- The winning line is highlighted
+- Restart button
 
-## React Compiler
+The interface is in French.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Code
 
-Note: This will impact Vite dev & build performances.
+| File | Role |
+| --- | --- |
+| `src/hooks/useBot.js` | The bot and the minimax algorithm |
+| `src/utils/checkWinner.js` | Finds the winner and the winning line |
+| `src/components` | The board and its cells |
 
-## Expanding the ESLint configuration
+## Run it
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+Built with React and Vite.
